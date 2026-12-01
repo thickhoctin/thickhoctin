@@ -2,7 +2,7 @@
 
 **Software Engineer | C++ · Python · Robotics · Autonomous Driving · Reinforcement Learning**
 
-I am a software engineer with an M.Sc. in **Automated Driving and Vehicle Safety** from Technische Hochschule Ingolstadt. My main interests are intelligent autonomous systems, reinforcement learning, robotics, simulation, and performance-oriented software development.
+I am a software engineer with an M.Eng. in **Automated Driving and Vehicle Safety** from Technische Hochschule Ingolstadt. My main interests are intelligent autonomous systems, reinforcement learning, robotics, simulation, and performance-oriented software development.
 
 ## Technical Focus
 
